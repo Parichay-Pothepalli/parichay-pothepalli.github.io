@@ -1,0 +1,1441 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Parichay Pothepalli</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css?v=13" />
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			:root { --accent: #22c55e; }
+			/* Hide original top nav/header; sidebar will replace */
+			#header, #nav, #intro, #footer, #copyright { display: none !important; }
+			/* Sidebar */
+			#sidebar { position: fixed; left: 0; top: 0; bottom: 0; width: 300px; padding: 2rem 1.5rem; background: rgba(10,16,10,0.68); backdrop-filter: blur(6px); color: #fff; z-index: 2000; overflow-y: auto; }
+			#sidebar .sidebar-brand { margin-bottom: 3rem; text-align: center; }
+			#sidebar .sidebar-brand .name { font-size: 1.4rem; font-weight: 800; letter-spacing: .1em; line-height: 1.2; color: #fff; }
+			#sidebar .bio { font-size: .95rem; opacity: .92; margin: .65rem 0 1rem; }
+			#sidebar .meta { margin: 0 0 1.25rem; font-size: .95rem; }
+			#sidebar .meta .label { opacity: .75; }
+			#sidebar .actions-vertical { display: grid; gap: .6rem; margin-bottom: 1.25rem; }
+			#sidebar .action-item { display: flex; align-items: center; gap: .6rem; }
+			#sidebar .action-item i { width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.05rem; color: var(--accent); background: rgba(34,197,94,0.15); border-radius: 6px; }
+			#sidebar .btn { display: inline-block; padding: .45rem .75rem; border-radius: 6px; text-decoration: none; font-weight: 600; line-height: 1.15; }
+			#sidebar .btn-accent { background: var(--accent); color: #0a0f0a; }
+			#sidebar .btn-ghost { border: 1px solid rgba(255,255,255,.25); color: #fff; }
+			#sidebar .btn-ghost:hover { border-color: var(--accent); color: #fff; }
+			#sidebar .menu { display: grid; gap: .5rem; }
+			#sidebar .menu a { display: block; padding: .75rem 1rem; color: #e5e7eb; text-decoration: none; border-left: 3px solid transparent; transition: all .2s ease; font-weight: 500; font-size: 1rem; }
+			#sidebar .menu a:hover { color: #fff; border-left-color: rgba(34,197,94,.6); }
+			#sidebar .menu a.active { color: #ffffff; border-left-color: var(--accent); }
+			#sidebar .group-projects { position: relative; }
+			#sidebar .submenu { margin-left: .75rem; display: none; padding-left: .5rem; border-left: 1px dashed rgba(255,255,255,.2); }
+			#sidebar .submenu a { font-size: .95rem; padding: .4rem 0 .4rem .25rem; }
+			#sidebar .group-projects:hover .submenu { display: block; }
+			/* Content sections hidden by default so only background shows initially */
+			.content-section { display: none; }
+			
+			/* Translucent Section Styling */
+			.translucent-section {
+				margin: 2rem;
+				background: rgba(10, 16, 10, 0.68);
+				backdrop-filter: blur(6px);
+				border-radius: 12px;
+				border: 1px solid rgba(255, 255, 255, 0.1);
+				padding: 3rem;
+				box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+			}
+
+            /* Home Section Teal Theme & Animation */
+			#home-section .translucent-section {
+				border: 1px solid rgba(20, 184, 166, 0.3);
+				box-shadow: 0 8px 32px rgba(20, 184, 166, 0.1);
+				opacity: 0;
+				transform: translateY(30px) scale(0.95);
+				transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+			}
+			
+			#home-section .translucent-section.animate-in {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+				border: 1px solid rgba(20, 184, 166, 0.5);
+				box-shadow: 0 12px 40px rgba(20, 184, 166, 0.2);
+			}
+			
+			/* Home Content Animation */
+			#home-section .section-header h1,
+			#home-section .section-header .bio,
+			#home-section .section-header .meta-info,
+			#home-section .home-actions {
+				opacity: 0;
+				transform: translateY(20px);
+				transition: all 0.6s ease;
+			}
+			
+			#home-section.animate-in .section-header h1 {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 0.3s;
+			}
+			
+			#home-section.animate-in .section-header .bio {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 0.5s;
+			}
+			
+			#home-section.animate-in .section-header .meta-info {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 0.7s;
+			}
+			
+			#home-section.animate-in .home-actions {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 0.9s;
+			}
+			
+			/* Skill Set Section */
+			.skill-set-section {
+				margin: 2rem 0;
+				opacity: 0;
+				transform: translateY(20px);
+				transition: all 0.6s ease;
+			}
+			
+			#home-section.animate-in .skill-set-section {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 1.1s;
+			}
+			
+			.skill-set-title {
+				font-size: 1.4rem;
+				font-weight: 700;
+				letter-spacing: 0.1em;
+				color: #14b8a6;
+				text-align: center;
+				margin-bottom: 1.5rem;
+				font-family: "Source Sans Pro", Helvetica, sans-serif;
+			}
+			
+			.skill-bars {
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+				max-width: 600px;
+				margin: 0 auto;
+			}
+			
+			.skill-item {
+				opacity: 0;
+				transform: translateX(-30px);
+				transition: all 0.4s ease;
+			}
+			
+			#home-section.animate-in .skill-item:nth-child(1) {
+				opacity: 1;
+				transform: translateX(0);
+				transition-delay: 1.3s;
+			}
+			
+			#home-section.animate-in .skill-item:nth-child(2) {
+				opacity: 1;
+				transform: translateX(0);
+				transition-delay: 1.4s;
+			}
+			
+			#home-section.animate-in .skill-item:nth-child(3) {
+				opacity: 1;
+				transform: translateX(0);
+				transition-delay: 1.5s;
+			}
+			
+			#home-section.animate-in .skill-item:nth-child(4) {
+				opacity: 1;
+				transform: translateX(0);
+				transition-delay: 1.6s;
+			}
+			
+			#home-section.animate-in .skill-item:nth-child(5) {
+				opacity: 1;
+				transform: translateX(0);
+				transition-delay: 1.7s;
+			}
+			
+			#home-section.animate-in .skill-item:nth-child(6) {
+				opacity: 1;
+				transform: translateX(0);
+				transition-delay: 1.8s;
+			}
+			
+			.skill-header {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 0.5rem;
+			}
+			
+			.skill-name {
+				font-size: 0.9rem;
+				font-weight: 600;
+				color: rgba(255, 255, 255, 0.9);
+				letter-spacing: 0.05em;
+				font-family: "Source Sans Pro", Helvetica, sans-serif;
+			}
+			
+			.skill-level {
+				font-size: 0.8rem;
+				font-weight: 700;
+				color: #14b8a6;
+				background: rgba(20, 184, 166, 0.1);
+				padding: 0.2rem 0.5rem;
+				border-radius: 12px;
+				border: 1px solid rgba(20, 184, 166, 0.3);
+				min-width: 24px;
+				text-align: center;
+			}
+			
+			.skill-bar {
+				height: 8px;
+				background: rgba(255, 255, 255, 0.1);
+				border-radius: 4px;
+				overflow: hidden;
+				position: relative;
+			}
+			
+			.skill-progress {
+				height: 100%;
+				background: linear-gradient(90deg, #14b8a6, #0d9488);
+				border-radius: 4px;
+				width: 0%;
+				transition: width 1.2s ease-in-out;
+				position: relative;
+			}
+			
+			.skill-progress::after {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+				animation: shimmer 2s infinite;
+			}
+			
+			@keyframes shimmer {
+				0% { transform: translateX(-100%); }
+				100% { transform: translateX(100%); }
+			}
+			
+			/* Teal Button Animations */
+			#home-section .action-btn {
+				transform: translateY(20px);
+				opacity: 0;
+				transition: all 0.4s ease;
+			}
+			
+			#home-section.animate-in .action-btn:nth-child(1) {
+				transform: translateY(0);
+				opacity: 1;
+				transition-delay: 2.0s;
+			}
+			
+			#home-section.animate-in .action-btn:nth-child(2) {
+				transform: translateY(0);
+				opacity: 1;
+				transition-delay: 2.1s;
+			}
+			
+			#home-section.animate-in .action-btn:nth-child(3) {
+				transform: translateY(0);
+				opacity: 1;
+				transition-delay: 2.2s;
+			}
+			
+			/* Projects Section Teal Theme & Animation */
+			.projects-section .translucent-section {
+				border: 1px solid rgba(20, 184, 166, 0.3);
+				box-shadow: 0 8px 32px rgba(20, 184, 166, 0.1);
+				opacity: 0;
+				transform: translateY(30px) scale(0.95);
+				transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+			}
+			
+			.projects-section .translucent-section.animate-in {
+				opacity: 1;
+				transform: translateY(0) scale(1);
+				border: 1px solid rgba(20, 184, 166, 0.5);
+				box-shadow: 0 12px 40px rgba(20, 184, 166, 0.2);
+			}
+			
+			/* Projects Grid */
+			.projects-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+				gap: 2rem;
+				margin-top: 2rem;
+			}
+			
+			.project-card {
+				background: rgba(20, 184, 166, 0.05);
+				border: 1px solid rgba(20, 184, 166, 0.2);
+				border-radius: 12px;
+				padding: 1.5rem;
+				transition: all 0.4s ease;
+				opacity: 0;
+				transform: translateY(30px);
+			}
+			
+			.project-card:hover {
+				transform: translateY(-5px);
+				border-color: rgba(20, 184, 166, 0.4);
+				box-shadow: 0 12px 24px rgba(20, 184, 166, 0.15);
+			}
+			
+			/* Project Card Animations */
+			#projects-ai-section.animate-in .project-card:nth-child(1),
+			#projects-ml-section.animate-in .project-card:nth-child(1),
+			#projects-stats-section.animate-in .project-card:nth-child(1) {
+				opacity: 1;
+				transform: translateY(0);
+				transition: all 0.6s ease 0.5s;
+			}
+			
+			#projects-ai-section.animate-in .project-card:nth-child(2),
+			#projects-ml-section.animate-in .project-card:nth-child(2),
+			#projects-stats-section.animate-in .project-card:nth-child(2) {
+				opacity: 1;
+				transform: translateY(0);
+				transition: all 0.6s ease 0.7s;
+			}
+			
+			.project-header {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 1rem;
+			}
+			
+			.project-header h3 {
+				color: #ffffff;
+				font-size: 1.3rem;
+				font-weight: 700;
+				margin: 0;
+				font-family: "Source Sans Pro", Helvetica, sans-serif;
+			}
+			
+			.project-tech {
+				background: rgba(20, 184, 166, 0.2);
+				color: #14b8a6;
+				padding: 0.25rem 0.75rem;
+				border-radius: 20px;
+				font-size: 0.8rem;
+				font-weight: 600;
+				border: 1px solid rgba(20, 184, 166, 0.3);
+			}
+			
+			.project-image {
+				width: 100%;
+				height: 200px;
+				overflow: hidden;
+				border-radius: 8px;
+				margin-bottom: 1rem;
+			}
+			
+			.project-image img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				transition: transform 0.4s ease;
+			}
+			
+			.project-card:hover .project-image img {
+				transform: scale(1.05);
+			}
+			
+			.project-description {
+				color: rgba(255, 255, 255, 0.85);
+				line-height: 1.6;
+				margin-bottom: 1rem;
+				font-size: 0.95rem;
+			}
+			
+			.project-tags {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5rem;
+			}
+			
+			.tag {
+				background: rgba(255, 255, 255, 0.1);
+				color: rgba(255, 255, 255, 0.8);
+				padding: 0.25rem 0.5rem;
+				border-radius: 15px;
+				font-size: 0.75rem;
+				font-weight: 500;
+				border: 1px solid rgba(255, 255, 255, 0.2);
+			}
+			
+			/* Projects & Blogs Content Animation */
+			#projects-ai-section .section-header h1,
+			#projects-ai-section .section-header .bio,
+			#projects-ml-section .section-header h1,
+			#projects-ml-section .section-header .bio,
+			#projects-stats-section .section-header h1,
+			#projects-stats-section .section-header .bio,
+			#blogs-section .section-header h1,
+			#blogs-section .section-header .bio {
+				opacity: 0;
+				transform: translateY(20px);
+				transition: all 0.6s ease;
+			}
+			
+			#projects-ai-section.animate-in .section-header h1,
+			#projects-ml-section.animate-in .section-header h1,
+			#projects-stats-section.animate-in .section-header h1,
+			#blogs-section.animate-in .section-header h1 {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 0.3s;
+			}
+			
+			#projects-ai-section.animate-in .section-header .bio,
+			#projects-ml-section.animate-in .section-header .bio,
+			#projects-stats-section.animate-in .section-header .bio,
+			#blogs-section.animate-in .section-header .bio {
+				opacity: 1;
+				transform: translateY(0);
+				transition-delay: 0.5s;
+			}
+			
+			/* Blogs Card Animations */
+			#blogs-section.animate-in .project-card:nth-child(1) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 0.5s; }
+			#blogs-section.animate-in .project-card:nth-child(2) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 0.6s; }
+			#blogs-section.animate-in .project-card:nth-child(3) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 0.7s; }
+			#blogs-section.animate-in .project-card:nth-child(4) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 0.8s; }
+			#blogs-section.animate-in .project-card:nth-child(5) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 0.9s; }
+			#blogs-section.animate-in .project-card:nth-child(6) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 1.0s; }
+			#blogs-section.animate-in .project-card:nth-child(7) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 1.1s; }
+			#blogs-section.animate-in .project-card:nth-child(8) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 1.2s; }
+			#blogs-section.animate-in .project-card:nth-child(9) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 1.3s; }
+			#blogs-section.animate-in .project-card:nth-child(10) { opacity: 1; transform: translateY(0); transition: all 0.6s ease 1.4s; }
+			
+			/* Experience uses the same card style as Home (no overrides) */
+			
+			.translucent-section .section-content {
+				text-align: center;
+				color: #fff;
+			}
+			
+			.translucent-section .section-header h1 {
+				font-size: 2.5rem;
+				font-weight: 800;
+				letter-spacing: 0.1em;
+				margin-bottom: 1rem;
+				color: #fff;
+			}
+			
+			.translucent-section .section-header .bio {
+				font-size: 1.1rem;
+				opacity: 0.9;
+				margin-bottom: 1.5rem;
+				line-height: 1.6;
+			}
+			
+			.translucent-section .section-header .meta-info {
+				margin-bottom: 2rem;
+				font-size: 1rem;
+				opacity: 0.8;
+			}
+			
+			.translucent-section .section-header .meta-info .label {
+				opacity: 0.75;
+			}
+			
+			.translucent-section .home-actions {
+				display: flex;
+				gap: 1rem;
+				justify-content: center;
+				flex-wrap: wrap;
+			}
+			
+			.translucent-section .action-btn {
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+				padding: 0.75rem 1.5rem;
+				border-radius: 8px;
+				text-decoration: none;
+				font-weight: 600;
+				transition: all 0.3s ease;
+			}
+			
+			.translucent-section .btn-accent {
+				background: #14b8a6;
+				color: #0a0f0a;
+			}
+			
+			.translucent-section .btn-accent:hover {
+				background: #0d9488;
+				transform: translateY(-2px);
+				box-shadow: 0 8px 25px rgba(20, 184, 166, 0.3);
+			}
+			
+			.translucent-section .btn-ghost {
+				border: 1px solid rgba(255, 255, 255, 0.3);
+				color: #fff;
+			}
+			
+			.translucent-section .btn-ghost:hover {
+				border-color: #14b8a6;
+				background: rgba(20, 184, 166, 0.1);
+				transform: translateY(-2px);
+				box-shadow: 0 8px 25px rgba(20, 184, 166, 0.15);
+			}
+			/* Push main content to the right */
+			body.with-sidebar #wrapper { margin-left: 300px; }
+			/* Accent utility */
+			.accent { color: var(--accent); }
+			/* Mobile */
+			#sidebar-toggle { display: none; }
+			@media (max-width: 980px) {
+				#sidebar { transform: translateX(-100%); transition: transform .25s ease; }
+				#sidebar.open { transform: translateX(0); }
+				body.with-sidebar #wrapper { margin-left: 0; }
+				#sidebar-toggle { display: inline-block; position: fixed; left: 12px; top: 12px; z-index: 2100; background: rgba(10,16,10,.75); color: #fff; border: 0; padding: .5rem .75rem; border-radius: 6px; }
+				.translucent-section {
+					margin: 1rem;
+					padding: 2rem 1.5rem;
+				}
+				.translucent-section .section-header h1 {
+					font-size: 2rem;
+				}
+				.translucent-section .home-actions {
+					flex-direction: column;
+					align-items: center;
+				}
+			}
+		</style>
+	</head>
+	<body class="is-preload with-sidebar">
+
+		<button id="sidebar-toggle" aria-label="Toggle sidebar">Menu</button>
+		<aside id="sidebar">
+			<div class="sidebar-brand">
+				<div class="name">PARICHAY POTHEPALLI</div>
+			</div>
+			<nav class="menu">
+				<a href="#" data-view="home" id="home-link">Home</a>
+				<a href="#" data-view="experience">Experience</a>
+				<div class="group-projects">
+					<a href="#" data-view="projects" id="projects-link">Projects</a>
+					<div class="submenu" id="projects-submenu">
+						<a href="#" data-view="projects-ai">AI</a>
+						<a href="#" data-view="projects-ml">ML</a>
+						<a href="#" data-view="projects-stats">Statistics</a>
+					</div>
+				</div>
+				<a href="#" data-view="blogs" id="blogs-link">Blogs</a>
+			</nav>
+		</aside>
+
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Home Section -->
+				<section id="home-section" class="content-section translucent-section">
+					<div class="section-content">
+						<header class="section-header">
+							<h1>PARICHAY POTHEPALLI</h1>
+							<p class="bio">Sr Data Scientist with 6 yrs of experience in Data Science and Machine Learning</p>
+						<div class="meta-info">
+							<span class="label">Visa Status:</span> Available upon request
+						</div>
+					</header>
+					
+					<!-- Skill Set Section -->
+					<div class="skill-set-section">
+						<h2 class="skill-set-title">SKILL SET</h2>
+						<div class="skill-bars">
+							<div class="skill-item">
+								<div class="skill-header">
+									<span class="skill-name">MACHINE LEARNING</span>
+									<span class="skill-level">9</span>
+								</div>
+								<div class="skill-bar">
+									<div class="skill-progress" data-level="90"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-header">
+									<span class="skill-name">COMPUTER VISION</span>
+									<span class="skill-level">8</span>
+								</div>
+								<div class="skill-bar">
+									<div class="skill-progress" data-level="80"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-header">
+									<span class="skill-name">DEEP LEARNING</span>
+									<span class="skill-level">8</span>
+								</div>
+								<div class="skill-bar">
+									<div class="skill-progress" data-level="80"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-header">
+									<span class="skill-name">PYTHON</span>
+									<span class="skill-level">9</span>
+								</div>
+								<div class="skill-bar">
+									<div class="skill-progress" data-level="90"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-header">
+									<span class="skill-name">JAVA</span>
+									<span class="skill-level">7</span>
+								</div>
+								<div class="skill-bar">
+									<div class="skill-progress" data-level="70"></div>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-header">
+									<span class="skill-name">GIT</span>
+									<span class="skill-level">8</span>
+								</div>
+								<div class="skill-bar">
+									<div class="skill-progress" data-level="80"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="home-actions">
+							<a href="#" class="action-btn btn-accent">
+								<i class="fas fa-download"></i>
+								Download Resume
+							</a>
+							<a href="https://github.com/" target="_blank" rel="noopener" class="action-btn btn-ghost">
+								<i class="fab fa-github"></i>
+								GitHub
+							</a>
+							<a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="action-btn btn-ghost">
+								<i class="fab fa-linkedin-in"></i>
+								LinkedIn
+							</a>
+						</div>
+					</div>
+				</section>
+
+				<!-- Intro -->
+					<div id="intro">
+						<h1>Parichay Pothepalli</h1>
+						<p>Sr Data Scientist with 6 yrs of experience in Data Science and Machine Learning</p>
+						
+						<!-- Minimalist Actions -->
+						<div class="intro-actions">
+							<a href="resume.pdf" class="minimal-link" download>Download Resume</a>
+							<span class="separator">|</span>
+							<a href="mailto:parichay@example.com" class="minimal-link">Contact Me</a>
+						</div>
+						
+						<div class="get-to-know">
+							<a href="#navigation" class="button-minimal scrolly">Get to know more</a>
+						</div>
+					</div>
+
+				<!-- Header (hidden when sidebar is present) -->
+					<header id="header">
+						<a href="index.html" class="logo">Massively</a>
+					</header>
+
+				<!-- Nav (replaced by sidebar) -->
+					<nav id="nav" class="navigation">
+						<ul class="links">
+							<li class="active"><a href="index.html" data-tab="about">About</a></li>
+							<li><a href="#" data-tab="projects">Projects</a></li>
+						</ul>
+						<ul class="icons">
+							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+							<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Secondary Nav removed; handled in sidebar -->
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Welcome / Blank landing -->
+							<section id="welcome-section" class="content-section">
+								<header class="major">
+									<h2>Welcome</h2>
+									<p>Select a section from the left to view content.</p>
+								</header>
+							</section>
+
+
+						<!-- Projects: AI -->
+							<section id="projects-ai-section" class="content-section translucent-section" style="display: none;">
+								<div class="section-content">
+									<header class="section-header">
+										<h1>AI PROJECTS</h1>
+										<p class="bio">Cutting-edge artificial intelligence solutions and innovations</p>
+									</header>
+									
+									<div class="projects-grid">
+										<div class="project-card">
+											<div class="project-header">
+												<h3>Autonomous Agents</h3>
+												<span class="project-tech">Deep RL</span>
+											</div>
+											<div class="project-image">
+												<img src="images/pic04.jpg" alt="Autonomous Agents" />
+											</div>
+											<p class="project-description">Multi-agent reinforcement learning system for autonomous decision making in complex environments</p>
+											<div class="project-tags">
+												<span class="tag">Python</span>
+												<span class="tag">TensorFlow</span>
+												<span class="tag">OpenAI Gym</span>
+											</div>
+										</div>
+										
+										<div class="project-card">
+											<div class="project-header">
+												<h3>Knowledge Graphs</h3>
+												<span class="project-tech">NLP</span>
+											</div>
+											<div class="project-image">
+												<img src="images/pic05.jpg" alt="Knowledge Graphs" />
+											</div>
+											<p class="project-description">Large-scale knowledge graph construction and reasoning for enterprise data intelligence</p>
+											<div class="project-tags">
+												<span class="tag">Neo4j</span>
+												<span class="tag">SPARQL</span>
+												<span class="tag">PyTorch</span>
+											</div>
+										</div>
+									</div>
+								</div>
+							</section>
+
+						<!-- Projects: ML -->
+							<section id="projects-ml-section" class="content-section translucent-section" style="display: none;">
+								<div class="section-content">
+									<header class="section-header">
+										<h1>MACHINE LEARNING PROJECTS</h1>
+										<p class="bio">Advanced ML solutions for real-world business challenges</p>
+									</header>
+									
+									<div class="projects-grid">
+										<div class="project-card">
+											<div class="project-header">
+												<h3>Demand Forecasting</h3>
+												<span class="project-tech">Time Series</span>
+											</div>
+											<div class="project-image">
+												<img src="images/pic06.jpg" alt="Demand Forecasting" />
+											</div>
+											<p class="project-description">Multi-variate time series forecasting model with 95% accuracy for supply chain optimization</p>
+											<div class="project-tags">
+												<span class="tag">Prophet</span>
+												<span class="tag">XGBoost</span>
+												<span class="tag">Pandas</span>
+											</div>
+										</div>
+										
+										<div class="project-card">
+											<div class="project-header">
+												<h3>Churn Prediction</h3>
+												<span class="project-tech">Classification</span>
+											</div>
+											<div class="project-image">
+												<img src="images/pic07.jpg" alt="Churn Prediction" />
+											</div>
+											<p class="project-description">Customer churn prediction system reducing retention costs by 40% using ensemble methods</p>
+											<div class="project-tags">
+												<span class="tag">Scikit-learn</span>
+												<span class="tag">LightGBM</span>
+												<span class="tag">MLflow</span>
+											</div>
+										</div>
+									</div>
+								</div>
+							</section>
+
+						<!-- Projects: Statistics -->
+							<section id="projects-stats-section" class="content-section translucent-section" style="display: none;">
+								<div class="section-content">
+									<header class="section-header">
+										<h1>STATISTICS PROJECTS</h1>
+										<p class="bio">Statistical analysis and experimentation for data-driven insights</p>
+									</header>
+									
+									<div class="projects-grid">
+										<div class="project-card">
+											<div class="project-header">
+												<h3>A/B Testing Framework</h3>
+												<span class="project-tech">Experimentation</span>
+											</div>
+											<div class="project-image">
+												<img src="images/pic02.jpg" alt="A/B Testing Framework" />
+											</div>
+											<p class="project-description">Scalable experimentation platform with statistical power analysis and multi-armed bandit optimization</p>
+											<div class="project-tags">
+												<span class="tag">Scipy</span>
+												<span class="tag">Statsmodels</span>
+												<span class="tag">R</span>
+											</div>
+										</div>
+										
+										<div class="project-card">
+											<div class="project-header">
+												<h3>Bayesian Inference Toolkit</h3>
+												<span class="project-tech">Inference</span>
+											</div>
+											<div class="project-image">
+												<img src="images/pic03.jpg" alt="Bayesian Inference" />
+											</div>
+											<p class="project-description">Probabilistic modeling toolkit for uncertainty quantification and decision making under risk</p>
+											<div class="project-tags">
+												<span class="tag">PyMC3</span>
+												<span class="tag">Stan</span>
+												<span class="tag">Matplotlib</span>
+											</div>
+										</div>
+									</div>
+								</div>
+							</section>
+
+						<!-- Blogs Section -->
+						<section id="blogs-section" class="content-section translucent-section" style="display: none;">
+							<div class="section-content">
+								<header class="section-header">
+									<h1>BLOG POSTS</h1>
+									<p class="bio">Technical articles and insights on data science, machine learning, and AI</p>
+								</header>
+								
+								<div class="projects-grid">
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Retrieval Augmented Generation</h3>
+											<span class="project-tech">RAG</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic01.jpg" alt="RAG Blog Post" />
+										</div>
+										<p class="project-description">GPT any website! Complete guide to implementing RAG systems for web content processing and question answering</p>
+										<div class="project-tags">
+											<span class="tag">Jan 2024</span>
+											<span class="tag">5 min read</span>
+											<span class="tag">61 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Transformers in LLMs</h3>
+											<span class="project-tech">NLP</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic02.jpg" alt="Transformers Blog Post" />
+										</div>
+										<p class="project-description">Deep dive into transformer architecture and its revolutionary impact on large language models in 2024</p>
+										<div class="project-tags">
+											<span class="tag">Jan 2024</span>
+											<span class="tag">6 min read</span>
+											<span class="tag">13 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Unsupervised Anomaly Detection</h3>
+											<span class="project-tech">Time Series</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic03.jpg" alt="Anomaly Detection Blog Post" />
+										</div>
+										<p class="project-description">Multivariate time series anomaly detection techniques without labeled data - Part 1 of comprehensive series</p>
+										<div class="project-tags">
+											<span class="tag">May 2023</span>
+											<span class="tag">6 min read</span>
+											<span class="tag">93 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Linear Regression Optimization</h3>
+											<span class="project-tech">ML Basics</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic04.jpg" alt="Linear Regression Blog Post" />
+										</div>
+										<p class="project-description">Why linear regression might not be giving you the best results and how to improve model performance</p>
+										<div class="project-tags">
+											<span class="tag">Nov 2022</span>
+											<span class="tag">5 min read</span>
+											<span class="tag">91 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Linear Regression Assumptions</h3>
+											<span class="project-tech">Statistics</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic05.jpg" alt="Regression Assumptions Blog Post" />
+										</div>
+										<p class="project-description">The 4 most fundamental yet overlooked assumptions of linear regression that every data scientist should know</p>
+										<div class="project-tags">
+											<span class="tag">Oct 2022</span>
+											<span class="tag">5 min read</span>
+											<span class="tag">67 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Linear Regression & Gradient Descent</h3>
+											<span class="project-tech">ML Theory</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic06.jpg" alt="Gradient Descent Blog Post" />
+										</div>
+										<p class="project-description">All you need to know about linear regression and gradient descent explained in just 7 minutes</p>
+										<div class="project-tags">
+											<span class="tag">Oct 2022</span>
+											<span class="tag">6 min read</span>
+											<span class="tag">52 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>SVM 101 - Fundamentals</h3>
+											<span class="project-tech">ML</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic07.jpg" alt="SVM Blog Post" />
+										</div>
+										<p class="project-description">Support Vector Machines fundamentals, mathematics, and code starters for beginners and practitioners</p>
+										<div class="project-tags">
+											<span class="tag">Jul 2022</span>
+											<span class="tag">7 min read</span>
+											<span class="tag">111 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Python Lists Guide Part 2</h3>
+											<span class="project-tech">Python</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic08.jpg" alt="Python Lists Blog Post" />
+										</div>
+										<p class="project-description">Everything you need to know about Python Lists - Advanced techniques and best practices (Part 2/2)</p>
+										<div class="project-tags">
+											<span class="tag">Apr 2022</span>
+											<span class="tag">3 min read</span>
+											<span class="tag">77 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>Python Lists Guide Part 1</h3>
+											<span class="project-tech">Python</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic09.jpg" alt="Python Lists Blog Post" />
+										</div>
+										<p class="project-description">Everything you need to know about Python Lists - Fundamentals and core concepts (Part 1/2)</p>
+										<div class="project-tags">
+											<span class="tag">Apr 2022</span>
+											<span class="tag">2 min read</span>
+											<span class="tag">45 👏</span>
+										</div>
+									</div>
+									
+									<div class="project-card">
+										<div class="project-header">
+											<h3>TensorFlow Developer Certificate</h3>
+											<span class="project-tech">Career</span>
+										</div>
+										<div class="project-image">
+											<img src="images/pic01.jpg" alt="TensorFlow Certificate Blog Post" />
+										</div>
+										<p class="project-description">How to pass the TensorFlow Developer Certificate and why it's worth pursuing in your ML career journey</p>
+										<div class="project-tags">
+											<span class="tag">Apr 2022</span>
+											<span class="tag">6 min read</span>
+											<span class="tag">260 👏</span>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+
+						<!-- Dynamic Experience Timeline -->
+						<section id="experience-section" class="content-section translucent-section">
+							<div class="dynamic-timeline-wrapper">
+								<header class="timeline-header">
+									<h1>PROFESSIONAL JOURNEY</h1>
+									<p>Key milestones in my data science and machine learning career</p>
+								</header>
+								
+								<div class="dynamic-timeline">
+									<div class="timeline-line"></div>
+									
+									<div class="timeline-item" data-year="2024">
+										<div class="timeline-dot"></div>
+										<div class="timeline-content">
+											<div class="timeline-year">2024 - Present</div>
+											<h3 class="timeline-title">Senior Data Scientist</h3>
+											<p class="timeline-company">Leading AI Innovation Team</p>
+											<ul class="timeline-details">
+												<li>Architected enterprise ML pipelines serving 10M+ users daily</li>
+												<li>Led 8-person cross-functional data science team</li>
+												<li>Achieved 35% model accuracy improvement through advanced feature engineering</li>
+											</ul>
+										</div>
+									</div>
+									
+									<div class="timeline-item" data-year="2022">
+										<div class="timeline-dot"></div>
+										<div class="timeline-content">
+											<div class="timeline-year">2022 - 2024</div>
+											<h3 class="timeline-title">Data Science Manager</h3>
+											<p class="timeline-company">Strategic Analytics Division</p>
+											<ul class="timeline-details">
+												<li>Generated $2.5M annual savings through optimization algorithms</li>
+												<li>Reduced model deployment time by 60% with MLOps practices</li>
+												<li>Established company-wide ML governance framework</li>
+											</ul>
+										</div>
+									</div>
+									
+									<div class="timeline-item" data-year="2020">
+										<div class="timeline-dot"></div>
+										<div class="timeline-content">
+											<div class="timeline-year">2020 - 2022</div>
+											<h3 class="timeline-title">Senior Data Analyst</h3>
+											<p class="timeline-company">Business Intelligence Team</p>
+											<ul class="timeline-details">
+												<li>Built real-time dashboards using Python, SQL, and Tableau</li>
+												<li>Increased marketing effectiveness by 45% through segmentation</li>
+												<li>Implemented A/B testing frameworks for data-driven decisions</li>
+											</ul>
+										</div>
+									</div>
+									
+									<div class="timeline-item" data-year="2019">
+										<div class="timeline-dot"></div>
+										<div class="timeline-content">
+											<div class="timeline-year">2019 - 2020</div>
+											<h3 class="timeline-title">Data Analyst</h3>
+											<p class="timeline-company">Research & Development</p>
+											<ul class="timeline-details">
+												<li>Analyzed large datasets to identify market trends and opportunities</li>
+												<li>Reduced manual analysis time by 70% through automation</li>
+												<li>Presented insights driving $5M+ strategic business pivots</li>
+											</ul>
+										</div>
+									</div>
+									
+									<div class="timeline-item" data-year="2018">
+										<div class="timeline-dot"></div>
+										<div class="timeline-content">
+											<div class="timeline-year">2018 - 2019</div>
+											<h3 class="timeline-title">Junior Data Scientist</h3>
+											<p class="timeline-company">Analytics Startup</p>
+											<ul class="timeline-details">
+												<li>Developed ML models using Python, scikit-learn, and TensorFlow</li>
+												<li>Performed exploratory data analysis and feature engineering</li>
+												<li>Contributed to open-source projects and published research papers</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+
+						<!-- Posts (hidden by default; legacy content) -->
+							<section class="posts" style="display: none;">
+								<article>
+									<header>
+										<span class="date">April 24, 2017</span>
+										<h2><a href="#">Sed magna<br />
+										ipsum faucibus</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
+									<ul class="actions special">
+										<li><a href="#" class="button">Full Story</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">April 22, 2017</span>
+										<h2><a href="#">Primis eget<br />
+										imperdiet lorem</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
+									<ul class="actions special">
+										<li><a href="#" class="button">Full Story</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">April 18, 2017</span>
+										<h2><a href="#">Ante mattis<br />
+										interdum dolor</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
+									<ul class="actions special">
+										<li><a href="#" class="button">Full Story</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">April 14, 2017</span>
+										<h2><a href="#">Tempus sed<br />
+										nulla imperdiet</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
+									<ul class="actions special">
+										<li><a href="#" class="button">Full Story</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">April 11, 2017</span>
+										<h2><a href="#">Odio magna<br />
+										sed consectetur</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
+									<ul class="actions special">
+										<li><a href="#" class="button">Full Story</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">April 7, 2017</span>
+										<h2><a href="#">Augue lorem<br />
+										primis vestibulum</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
+									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
+									<ul class="actions special">
+										<li><a href="#" class="button">Full Story</a></li>
+									</ul>
+								</article>
+							</section>
+
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<form method="post" action="#">
+								<div class="fields">
+									<div class="field">
+										<label for="name">Name</label>
+										<input type="text" name="name" id="name" />
+									</div>
+									<div class="field">
+										<label for="email">Email</label>
+										<input type="text" name="email" id="email" />
+									</div>
+									<div class="field">
+										<label for="message">Message</label>
+										<textarea name="message" id="message" rows="3"></textarea>
+									</div>
+								</div>
+								<ul class="actions">
+									<li><input type="submit" value="Send Message" /></li>
+								</ul>
+							</form>
+						</section>
+						<section class="split contact">
+							<section class="alt">
+								<h3>Address</h3>
+								<p>1234 Somewhere Road #87257<br />
+								Nashville, TN 00000-0000</p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="#">(000) 000-0000</a></p>
+							</section>
+							<section>
+								<h3>Email</h3>
+								<p><a href="#">info@untitled.tld</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
+									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			
+			<!-- Sidebar + View Switcher Script -->
+			<script>
+				$(document).ready(function() {
+					// Smooth scroll for CTA
+					$('.button-minimal.scrolly').on('click', function(e) {
+						e.preventDefault();
+						$('html, body').animate({ scrollTop: $('#experience-section').offset().top - 20 }, 700);
+					});
+
+					// Mobile sidebar toggle
+					$('#sidebar-toggle').on('click', function() {
+						$('#sidebar').toggleClass('open');
+					});
+
+					function setActiveMenu(selector) {
+						$('#sidebar .menu a').removeClass('active');
+						$('#sidebar .submenu a').removeClass('active');
+						$(selector).addClass('active');
+					}
+
+					function showSection(sectionId) {
+						$('.content-section').hide();
+						$(sectionId).show();
+					}
+
+					function openProjectsSubmenu() {
+						$('#projects-submenu').slideDown(150);
+						$('#projects-link').addClass('active');
+					}
+
+					function closeProjectsSubmenu() {
+						$('#projects-submenu').slideUp(150);
+					}
+
+					// Home section
+					$('#home-link').on('click', function(e) {
+						e.preventDefault();
+						setActiveMenu(this);
+						closeProjectsSubmenu();
+						showSection('#home-section');
+						// Trigger teal animation
+						setTimeout(function() {
+							$('#home-section .translucent-section').addClass('animate-in');
+							$('#home-section').addClass('animate-in');
+							
+							// Animate skill bars
+							setTimeout(function() {
+								$('.skill-progress').each(function(index) {
+									const $bar = $(this);
+									const level = $bar.data('level');
+									setTimeout(function() {
+										$bar.css('width', level + '%');
+									}, index * 100);
+								});
+							}, 1500);
+						}, 100);
+					});
+
+					// Primary menu
+					$('#sidebar .menu a[data-view="experience"]').on('click', function(e) {
+						e.preventDefault();
+						setActiveMenu(this);
+						closeProjectsSubmenu();
+						showSection('#experience-section');
+						// Initialize timeline animations when section is shown
+						setTimeout(function() {
+							if (window.initTimelineAnimations) {
+								window.initTimelineAnimations();
+								// Force initial update
+								if (window.updateTimelineOnScroll) {
+									window.updateTimelineOnScroll();
+								}
+							}
+						}, 200);
+					});
+
+					$('#sidebar .menu a#projects-link').on('click', function(e) {
+						e.preventDefault();
+						openProjectsSubmenu();
+						// Default to AI when opening Projects
+						setActiveMenu('#projects-submenu a[data-view="projects-ai"]');
+						showSection('#projects-ai-section');
+						// Trigger AI animation
+						setTimeout(function() {
+							$('#projects-ai-section .translucent-section').addClass('animate-in');
+							$('#projects-ai-section').addClass('animate-in');
+						}, 100);
+					});
+
+					// Submenu
+					$('#projects-submenu a').on('click', function(e) {
+						e.preventDefault();
+						setActiveMenu(this);
+						openProjectsSubmenu();
+						var view = $(this).data('view');
+						
+						if (view === 'projects-ai') {
+							showSection('#projects-ai-section');
+							setTimeout(function() {
+								$('#projects-ai-section .translucent-section').addClass('animate-in');
+								$('#projects-ai-section').addClass('animate-in');
+							}, 100);
+						}
+						if (view === 'projects-ml') {
+							showSection('#projects-ml-section');
+							setTimeout(function() {
+								$('#projects-ml-section .translucent-section').addClass('animate-in');
+								$('#projects-ml-section').addClass('animate-in');
+							}, 100);
+						}
+						if (view === 'projects-stats') {
+							showSection('#projects-stats-section');
+							setTimeout(function() {
+								$('#projects-stats-section .translucent-section').addClass('animate-in');
+								$('#projects-stats-section').addClass('animate-in');
+							}, 100);
+						}
+					});
+
+					// Blogs section
+					$('#blogs-link').on('click', function(e) {
+						e.preventDefault();
+						setActiveMenu(this);
+						closeProjectsSubmenu();
+						showSection('#blogs-section');
+						// Trigger blogs animation
+						setTimeout(function() {
+							$('#blogs-section .translucent-section').addClass('animate-in');
+							$('#blogs-section').addClass('animate-in');
+						}, 100);
+					});
+
+					// Initial state: show nothing (background only)
+					$('body').addClass('with-sidebar');
+					$('.content-section').hide();
+				});
+			</script>
+			
+			<!-- Dynamic Timeline Animation Script -->
+			<script>
+				$(document).ready(function() {
+					// Dynamic Timeline Animation Functions
+					function initTimelineAnimations() {
+						const timelineItems = $('.timeline-item');
+						
+						// Remove all active states initially
+						timelineItems.removeClass('active');
+						
+						// Activate first item by default
+						if (timelineItems.length > 0) {
+							$(timelineItems[0]).addClass('active');
+						}
+						
+						// Set up scroll listener
+						$(window).off('scroll.timeline').on('scroll.timeline', function() {
+							if (!window.timelineTicking) {
+								requestAnimationFrame(updateTimelineOnScroll);
+								window.timelineTicking = true;
+							}
+						});
+					}
+					
+					function updateTimelineOnScroll() {
+						const scrollTop = $(window).scrollTop();
+						const windowHeight = $(window).height();
+						const documentHeight = $(document).height();
+						const timelineItems = $('.timeline-item');
+						
+						let activeItem = null;
+						let closestDistance = Infinity;
+						
+						// Check if we're near the bottom of the page
+						const isNearBottom = scrollTop + windowHeight >= documentHeight - 100;
+						
+						timelineItems.each(function(index) {
+							const $item = $(this);
+							const itemTop = $item.offset().top;
+							const itemHeight = $item.outerHeight();
+							const itemCenter = itemTop + (itemHeight / 2);
+							const viewportCenter = scrollTop + (windowHeight / 2);
+							
+							// Calculate distance from viewport center
+							const distance = Math.abs(itemCenter - viewportCenter);
+							
+							// Special handling for last item when near bottom
+							if (isNearBottom && index === timelineItems.length - 1) {
+								activeItem = $item;
+								return false; // break out of each loop
+							}
+							
+							// Check if item is in view and closest to center
+							if (itemTop < scrollTop + windowHeight && itemTop + itemHeight > scrollTop) {
+								if (distance < closestDistance) {
+									closestDistance = distance;
+									activeItem = $item;
+								}
+							}
+						});
+						
+						// Update active states - only one item active at a time
+						timelineItems.removeClass('active');
+						if (activeItem) {
+							activeItem.addClass('active');
+						}
+						
+						window.timelineTicking = false;
+					}
+					
+					// Initialize timeline animations when needed
+					window.initTimelineAnimations = initTimelineAnimations;
+					window.updateTimelineOnScroll = updateTimelineOnScroll;
+				});
+			</script>
+
+	</body>
+</html>
